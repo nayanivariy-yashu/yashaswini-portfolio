@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of N. Yashaswini – B.Tech CSE student skilled in web development, Python, SQL and data analysis." />
+  <meta name="theme-color" content="#f97316" />
+  <title>N. Yashaswini | Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fff7ed', 100: '#ffedd5', 400: '#fb923c',
+              500: '#f97316', 600: '#ea580c', 700: '#c2410c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Left → right slide-in on scroll */
+    .slide-item {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: opacity .7s ease-out, transform .7s ease-out;
+    }
+    .slide-item.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slide-item { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur border-b border-orange-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#home" class="font-bold text-brand-600 text-lg">N. Yashaswini</a>
+      <button id="menuBtn" class="md:hidden text-brand-600 text-2xl" aria-label="Toggle menu">☰</button>
+      <ul class="hidden md:flex gap-6 text-sm font-medium">
+        <li><a href="#about" class="hover:text-brand-500">About</a></li>
+        <li><a href="#projects" class="hover:text-brand-500">Projects</a></li>
+        <li><a href="#skills" class="hover:text-brand-500">Skills</a></li>
+        <li><a href="#education" class="hover:text-brand-500">Education</a></li>
+        <li><a href="#contact" class="hover:text-brand-500">Contact</a></li>
+      </ul>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-orange-100 px-4 py-3 space-y-2 text-sm">
+      <a href="#about" class="block hover:text-brand-500">About</a>
+      <a href="#projects" class="block hover:text-brand-500">Projects</a>
+      <a href="#skills" class="block hover:text-brand-500">Skills</a>
+      <a href="#education" class="block hover:text-brand-500">Education</a>
+      <a href="#contact" class="block hover:text-brand-500">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="pt-28 pb-16 bg-gradient-to-b from-brand-50 to-white">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+
+      <div class="slide-item order-2 md:order-1 text-center md:text-left flex-1">
+        <p class="text-brand-600 font-semibold tracking-wide uppercase text-sm">Hello, I'm</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mt-2">N. Yashaswini</h1>
+        <p class="mt-4 text-gray-600 max-w-xl">
+          Third-year Computer Science &amp; Engineering student at SITAMS, passionate about
+          <span class="text-brand-600 font-semibold">web development</span>,
+          <span class="text-brand-600 font-semibold">data analysis</span> and building practical applications.
+        </p>
+        <div class="mt-6 flex gap-3 justify-center md:justify-start">
+          <a href="#projects" class="px-5 py-2.5 rounded-lg bg-brand-500 text-white font-semibold shadow hover:bg-brand-600 transition">View Projects</a>
+          <a href="#contact" class="px-5 py-2.5 rounded-lg border-2 border-brand-500 text-brand-600 font-semibold hover:bg-brand-50 transition">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="slide-item order-1 md:order-2 flex-shrink-0">
+        <img src="./assets/profile.jpg"
+             alt="N. Yashaswini – Computer Science Engineering Student"
+             class="w-56 h-56 md:w-80 md:h-80 rounded-full object-cover object-[center_25%]
+                    ring-4 ring-brand-500 ring-offset-4 ring-offset-white shadow-2xl
+                    transition-transform duration-500 hover:scale-105" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="slide-item text-3xl font-bold text-brand-600 mb-8">About Me</h2>
+      <div class="slide-item bg-white border border-orange-200 rounded-2xl shadow-md p-6 md:p-8">
+        <p class="text-gray-700 leading-relaxed">
+          Motivated third-year CSE undergraduate with a CGPA of 7.34. Familiar with HTML, CSS,
+          JavaScript, Python, SQL and Git/GitHub, with hands-on experience in academic projects.
+          A quick learner with strong problem-solving ability and a collaborative mindset.
+        </p>
+        <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+          <div class="bg-brand-50 rounded-xl p-4">
+            <p class="text-2xl font-bold text-brand-600">7.34</p>
+            <p class="text-xs text-gray-500">CGPA</p>
+          </div>
+          <div class="bg-brand-50 rounded-xl p-4">
+            <p class="text-2xl font-bold text-brand-600">3+</p>
+            <p class="text-xs text-gray-500">Projects</p>
+          </div>
+          <div class="bg-brand-50 rounded-xl p-4">
+            <p class="text-2xl font-bold text-brand-600">3</p>
+            <p class="text-xs text-gray-500">Languages</p>
+          </div>
+          <div class="bg-brand-50 rounded-xl p-4">
+            <p class="text-2xl font-bold text-brand-600">1</p>
+            <p class="text-xs text-gray-500">Certification</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16 bg-brand-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="slide-item text-3xl font-bold text-brand-600 mb-8">Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <article class="slide-item bg-white rounded-2xl shadow-md hover:shadow-xl transition p-6 border-t-4 border-brand-500">
+          <h3 class="font-bold text-lg text-gray-900">MoodVerse</h3>
+          <p class="text-sm text-gray-500 mb-3">Mood-based entertainment &amp; mood-tracking website</p>
+          <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+            <li>Responsive UI with HTML &amp; CSS, JavaScript for mood selection</li>
+            <li>Mood-based quotes, activity ideas &amp; music suggestions</li>
+            <li>Mood journal &amp; history via browser localStorage</li>
+          </ul>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">HTML</span>
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">CSS</span>
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="slide-item bg-white rounded-2xl shadow-md hover:shadow-xl transition p-6 border-t-4 border-brand-500">
+          <h3 class="font-bold text-lg text-gray-900">Online Shopping Data Analysis</h3>
+          <p class="text-sm text-gray-500 mb-3">Data analysis project</p>
+          <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+            <li>Explored sales trends &amp; customer purchasing patterns</li>
+            <li>Python + Pandas for cleaning; SQL for filtering &amp; grouping</li>
+            <li>Presented insights through metrics &amp; visuals</li>
+          </ul>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">Python</span>
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">Pandas</span>
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">SQL</span>
+          </div>
+        </article>
+
+        <article class="slide-item bg-white rounded-2xl shadow-md hover:shadow-xl transition p-6 border-t-4 border-brand-500">
+          <h3 class="font-bold text-lg text-gray-900">Student Management System</h3>
+          <p class="text-sm text-gray-500 mb-3">Student information management app</p>
+          <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+            <li>Add, view, search, update &amp; delete student records</li>
+            <li>Python for logic, SQL for storage &amp; retrieval</li>
+            <li>Manages ID, name, course &amp; marks</li>
+          </ul>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">Python</span>
+            <span class="bg-brand-100 text-brand-700 px-2 py-1 rounded">SQL</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS + CERTIFICATIONS -->
+  <section id="skills" class="py-16">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <div class="slide-item bg-white border border-orange-200 rounded-2xl shadow-md p-6">
+        <h2 class="text-2xl font-bold text-brand-600 mb-4">Technical Skills</h2>
+        <div class="space-y-3 text-sm">
+          <p><span class="font-semibold text-gray-900">Programming:</span> Python, Java (Basics), JavaScript, SQL</p>
+          <p><span class="font-semibold text-gray-900">Web:</span> HTML, CSS</p>
+          <p><span class="font-semibold text-gray-900">Tools:</span> Git, GitHub, VS Code</p>
+          <p><span class="font-semibold text-gray-900">Core:</span> DBMS, Operating Systems, Computer Networks, Software Engineering</p>
+          <p><span class="font-semibold text-gray-900">Strengths:</span> Problem-solving, quick learning, teamwork, communication, adaptability</p>
+        </div>
+      </div>
+
+      <div class="slide-item bg-white border border-orange-200 rounded-2xl shadow-md p-6">
+        <h2 class="text-2xl font-bold text-brand-600 mb-4">Certifications</h2>
+        <div class="bg-brand-50 rounded-xl p-4">
+          <p class="font-semibold text-gray-900">NPTEL – Business English Communication</p>
+          <p class="text-sm text-gray-600">Elite • 71% • 12-week course • IIT Madras / SWAYAM</p>
+        </div>
+        <h3 class="text-lg font-bold text-brand-600 mt-6 mb-2">Languages</h3>
+        <p class="text-sm text-gray-700">Telugu (Fluent) • English (Proficient) • Kannada (Basic)</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="py-16 bg-brand-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="slide-item text-3xl font-bold text-brand-600 mb-8">Education</h2>
+      <div class="space-y-4">
+        <div class="slide-item bg-white rounded-2xl shadow-md p-6 border-l-4 border-brand-500">
+          <h3 class="font-bold text-gray-900">Srinivasa Institute of Technology and Management Studies (SITAMS)</h3>
+          <p class="text-sm text-gray-600">B.Tech – Computer Science and Engineering | 3rd Year</p>
+          <p class="text-sm text-brand-600 font-semibold">CGPA: 7.34</p>
+        </div>
+        <div class="slide-item bg-white rounded-2xl shadow-md p-6 border-l-4 border-brand-500">
+          <h3 class="font-bold text-gray-900">Sri Chaitanya Junior College, Tirupati</h3>
+          <p class="text-sm text-gray-600">Intermediate – MPC Stream | 06/2022 – 06/2024</p>
+          <p class="text-sm text-brand-600 font-semibold">Percentage: 76%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="slide-item text-3xl font-bold text-brand-600 mb-8">Contact</h2>
+      <div class="slide-item bg-brand-500 text-white rounded-2xl shadow-lg p-8 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+        <div>
+          <p class="text-sm opacity-80">Phone</p>
+          <a href="tel:9059185694" class="font-semibold hover:underline">9059185694</a>
+        </div>
+        <div>
+          <p class="text-sm opacity-80">Email</p>
+          <a href="mailto:nayanivariy@gmail.com" class="font-semibold hover:underline">nayanivariy@gmail.com</a>
+        </div>
+        <div>
+          <p class="text-sm opacity-80">Location</p>
+          <p class="font-semibold">Chittoor, Andhra Pradesh</p>
+        </div>
+      </div>
+
+      <div class="slide-item mt-6 flex justify-center gap-4">
+        <a href="https://www.linkedin.com/in/yashaswini-nayanivari-6521733a4"
+           target="_blank" rel="noopener noreferrer"
+           class="px-5 py-2.5 rounded-lg bg-[#0A66C2] text-white font-medium hover:bg-[#004182] transition shadow">
+          LinkedIn
+        </a>
+        <a href="https://github.com/nayanivariy-yashu"
+           target="_blank" rel="noopener noreferrer"
+           class="px-5 py-2.5 rounded-lg bg-gray-900 text-white font-medium hover:bg-gray-700 transition shadow">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-6 text-center text-sm text-gray-500 border-t border-orange-100">
+    © <span id="year"></span> N. Yashaswini. All rights reserved.
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.slide-item').forEach((el) => observer.observe(el));
+  </script>
+
+</body>
+</html>
